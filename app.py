@@ -2,11 +2,7 @@
 from flask import Flask , render_template,request,redirect,url_for,jsonify
 
 import sqlite3
-# sqlite3 is lightweight,filebased relational database that comes built into
-# python. It allows to store,update,delete,retrieve data without installing a seperate database server
 
-# Flask : Flask is a micrp web framework written in python that provide tool and libraries for 
-# developing web application quickly and efficiently.
 
 from datetime import datetime
 
